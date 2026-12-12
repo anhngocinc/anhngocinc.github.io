@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N-Software — Hệ Sinh Thái Công Cụ R&amp;D | AnhNgocInc</title>
+  <meta name="description"
+    content="N-Software bởi AnhNgocInc: 6 ứng dụng tự nghiên cứu và phát triển phục vụ thực tế sản xuất hình ảnh, âm thanh, đào tạo và tư duy logic — VisioNscope, NDT Keylover, nCubix, QuickProj, Wave N Player và AirBlade N Player.">
+
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <meta property="og:title" content="N-Software — Hệ Sinh Thái Công Cụ R&D | AnhNgocInc">
+  <meta property="og:description"
+    content="Những phần mềm gọn nhẹ, thực dụng được viết từ nhu cầu thật trong phòng dựng, phòng thu và lớp học của AnhNgocInc.">
+  <meta property="og:image" content="assets/visionscope-about.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css?v=20261212b">
+  <link rel="stylesheet" href="css/content-view.css?v=20261212b">
+</head>
+
+<body>
+
+  <div class="app-viewport">
+    <main class="bento-wrapper">
+
+      <!-- HEADER ĐỒNG BỘ TOÀN TRANG -->
+      <header class="site-header anim-fade-up">
+        <a href="index.html" class="brand-badge" style="text-decoration: none;">
+          <div class="brand-logo-wrapper">
+            <img src="assets/logo.png" alt="AnhNgocInc Logo" class="brand-logo-img">
+          </div>
+          <div>
+            <h2 class="brand-title">AnhNgoc<span>Inc</span></h2>
+            <span class="brand-tagline">Founder, Research and Development</span>
+          </div>
+        </a>
+
+        <ul class="site-nav-menu">
+          <li><a href="index.html" class="nav-link-pill">Trang chủ</a></li>
+          <li><a href="gallery.html" class="nav-link-pill">Dự án</a></li>
+          <li><a href="n-software.html" class="nav-link-pill is-active">N-Software</a></li>
+          <li><a href="videos.html" class="nav-link-pill">Video (YouTube)</a></li>
+          <li><a href="audio.html" class="nav-link-pill">Audio (Hanoirec)</a></li>
+        </ul>
+      </header>
+
+      <!-- BANNER GIỚI THIỆU N-SOFTWARE -->
+      <section class="bento-card paper-card anim-fade-up" style="padding: 30px; margin-bottom: 24px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;">
+          <div style="max-width: 780px;">
+            <span class="badge-tag" style="margin-bottom: 10px; display: inline-block;">N-SOFTWARE • RESEARCH &amp; DEVELOPMENT</span>
+            <h1 class="editorial-heading" style="font-size: 1.95rem; color: var(--text-paper-primary); margin-bottom: 10px;">
+              <span class="gold-text-dark">N-Software</span> — Công Cụ Sinh Ra Từ Phòng Làm Việc Thực Tế
+            </h1>
+            <p style="color: var(--text-paper-secondary); font-size: 0.95rem; line-height: 1.7; margin: 0;">
+              Mỗi ứng dụng dưới đây đều bắt nguồn từ một thao tác lặp đi lặp lại trong quá trình làm hậu kỳ, chỉnh màu, thu âm và giảng dạy nhiều năm qua. Không chạy theo sự phức tạp — chỉ tập trung vào độ nhẹ, tốc độ phản hồi và tính thực dụng hàng ngày cho người làm nghề.
+            </p>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="mailto:anhngocinc@gmail.com?subject=Trao%20doi%20ve%20N-Software" class="btn-primary">
+              <span>Đăng ký trải nghiệm / Góp ý</span>
+            </a>
+            <a href="index.html" class="btn-secondary">
+              <span>Về Trang Chủ</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- LƯỚI 6 PHẦN MỀM N-SOFTWARE (3 CỘT x 2 HÀNG) -->
+      <div class="software-catalog-grid anim-fade-up">
+
+        <!-- 01. VisioNscope -->
+        <article class="bento-card software-catalog-card">
+          <div class="software-cover-box">
+            <img src="assets/visionscope-about.jpg" alt="VisioNscope GPU Video Scope Overlay" loading="lazy">
+            <span class="software-lang-pill">C++20 • Direct3D 11 • HLSL</span>
+          </div>
+          <div class="software-card-body">
+            <div class="software-title-row">
+              <img src="assets/visionscope-icon.png" alt="VisioNscope Icon" class="software-mini-icon">
+              <div>
+                <h2 class="software-name">VisioNscope</h2>
+                <span class="software-sub">Real-time GPU Video Scope Overlay</span>
+              </div>
+            </div>
+            <p class="software-desc">
+              Tiện ích overlay trong suốt hiển thị Waveform, RGB Parade, Vectorscope và Histogram trực tiếp trên màn hình Windows — chạy hoàn toàn bằng Compute Shader trên GPU, không ghi nhận hay truyền dữ liệu ra ngoài.
+            </p>
+            <div class="software-footer-row">
+              <span class="software-meta-note">Windows 10/11 • &lt; 80MB RAM</span>
+              <a href="content/projects/visionscope.html" class="header-action-link">
+                <span>Chi tiết kỹ thuật</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02. NDT Keylover -->
+        <article class="bento-card software-catalog-card">
+          <div class="software-cover-box">
+            <img src="assets/keylover-about.jpg" alt="NDT Keylover Keyboard Overlay Widget" loading="lazy">
+            <span class="software-lang-pill">Rust • Win32/AppKit • tiny-skia</span>
+          </div>
+          <div class="software-card-body">
+            <div class="software-title-row">
+              <img src="assets/keylover-icon.png" alt="NDT Keylover Icon" class="software-mini-icon">
+              <div>
+                <h2 class="software-name">NDT Keylover</h2>
+                <span class="software-sub">Transparent Keyboard Overlay Widget</span>
+              </div>
+            </div>
+            <p class="software-desc">
+              Bàn phím ảo trong suốt phục vụ giảng dạy dựng phim và hướng dẫn phím tắt tại NDT Post-Production. Chia cụm phím độc lập, xuyên chuột (Passive), không cướp focus, tiêu thụ khoảng 10–25MB RAM.
+            </p>
+            <div class="software-footer-row">
+              <span class="software-meta-note">Windows &amp; macOS • 0% Keylog</span>
+              <a href="content/projects/keylover.html" class="header-action-link">
+                <span>Chi tiết kỹ thuật</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03. nCubix -->
+        <article class="bento-card software-catalog-card">
+          <div class="software-cover-box is-contain">
+            <img src="assets/ncubix-icon.png" alt="nCubix 3D Rubik Simulator" loading="lazy">
+            <span class="software-lang-pill">TypeScript • Three.js • Canvas 2D</span>
+          </div>
+          <div class="software-card-body">
+            <div class="software-title-row">
+              <img src="assets/ncubix-icon.png" alt="nCubix Icon" class="software-mini-icon">
+              <div>
+                <h2 class="software-name">nCubix</h2>
+                <span class="software-sub">3D Rubik Simulator &amp; Cycle Graph</span>
+              </div>
+            </div>
+            <p class="software-desc">
+              Ứng dụng mô phỏng khối Rubik 3D đồng bộ trực tiếp với đồ thị chu trình hoán vị 2D, tích hợp bộ giải, bộ đếm chuẩn WCA và chế độ học trực quan cho người mới, speedcuber và giáo dục STEM.
+            </p>
+            <div class="software-footer-row">
+              <span class="software-meta-note">Web • Desktop • Mobile</span>
+              <a href="content/projects/ncubix.html" class="header-action-link">
+                <span>Chi tiết kỹ thuật</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04. QuickProj -->
+        <article class="bento-card software-catalog-card">
+          <div class="software-cover-box is-contain">
+            <img src="assets/quickproj-icon.png" alt="QuickProj Premiere Automation" loading="lazy">
+            <span class="software-lang-pill">Rust • ffprobe • Windows Shell</span>
+          </div>
+          <div class="software-card-body">
+            <div class="software-title-row">
+              <img src="assets/quickproj-icon.png" alt="QuickProj Icon" class="software-mini-icon">
+              <div>
+                <h2 class="software-name">QuickProj</h2>
+                <span class="software-sub">Premiere Pro Project Automation</span>
+              </div>
+            </div>
+            <p class="software-desc">
+              Khởi tạo sẵn file project Adobe Premiere Pro 2022+ chỉ bằng 1 cú nhấp chuột phải trong Windows Explorer. Quét hàng nghìn tệp media dưới 1 giây, giữ nguyên cây thư mục Nested Bins và tạo Sequence chuẩn.
+            </p>
+            <div class="software-footer-row">
+              <span class="software-meta-note">v0.1.0 • Premiere 2022+</span>
+              <a href="content/projects/quickproj.html" class="header-action-link">
+                <span>Chi tiết kỹ thuật</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05. Wave N Player -->
+        <article class="bento-card software-catalog-card">
+          <div class="software-cover-box">
+            <img src="assets/wavenplayer-splash.png" alt="Wave N Player Audio Sample Browser" loading="lazy">
+            <span class="software-lang-pill">Audio Engine • Resonic UX</span>
+          </div>
+          <div class="software-card-body">
+            <div class="software-title-row">
+              <img src="assets/wavenplayer-icon.png" alt="Wave N Player Icon" class="software-mini-icon">
+              <div>
+                <h2 class="software-name">Wave N Player 1.2.2</h2>
+                <span class="software-sub">Instant Audio Sample Browser</span>
+              </div>
+            </div>
+            <p class="software-desc">
+              Trình duyệt và nghe thử thư viện sample âm thanh tốc độ cao với độ trễ gần như bằng 0. Hiển thị dạng sóng toàn diện, hỗ trợ kéo thả trực tiếp sang DAW / Premiere Pro và chọn thiết bị xuất âm thanh riêng.
+            </p>
+            <div class="software-footer-row">
+              <span class="software-meta-note">v1.2.2 • Song ngữ Việt–Anh</span>
+              <a href="content/projects/wave-n-player.html" class="header-action-link">
+                <span>Chi tiết kỹ thuật</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06. AirBlade N Player -->
+        <article class="bento-card software-catalog-card">
+          <div class="software-cover-box">
+            <img src="assets/airblade-splash.png" alt="AirBlade N Player Video Player" loading="lazy">
+            <span class="software-lang-pill">Python • PySide6 • libmpv</span>
+          </div>
+          <div class="software-card-body">
+            <div class="software-title-row">
+              <img src="assets/airblade-icon.png" alt="AirBlade N Player Icon" class="software-mini-icon">
+              <div>
+                <h2 class="software-name">AirBlade N Player 0.1.2</h2>
+                <span class="software-sub">Desktop Video Player &amp; Clipper</span>
+              </div>
+            </div>
+            <p class="software-desc">
+              Trình phát video desktop lấy cảm hứng từ VLC/MPC-HC: phóng to khung hình theo tọa độ con trỏ chuột, thanh Address Bar phát luồng trực tuyến, điều hướng thư mục Natural Sort và cắt clip lossless (<code>-c copy</code>).
+            </p>
+            <div class="software-footer-row">
+              <span class="software-meta-note">v0.1.2 • FFmpeg Lossless</span>
+              <a href="content/projects/airblade-n-player.html" class="header-action-link">
+                <span>Chi tiết kỹ thuật</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- KHỐI TRAO ĐỔI & GÓP Ý CỘNG ĐỒNG -->
+      <section class="bento-card anim-fade-up" style="margin-top: 24px; padding: 26px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+          <div>
+            <span class="card-meta-tag" style="margin-bottom: 6px;">OPEN FEEDBACK • CHIA SẺ &amp; CẢI TIẾN</span>
+            <h2 class="editorial-heading" style="font-size: 1.25rem; color: #fff; margin-bottom: 4px;">
+              Quan tâm trải nghiệm hoặc có ý tưởng công cụ mới cho phòng dựng?
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; margin: 0;">
+              Mọi góp ý từ anh em làm hậu kỳ, kỹ thuật viên và giảng viên đều rất quý giá để hoàn thiện các bản dựng tiếp theo.
+            </p>
+          </div>
+          <a href="mailto:anhngocinc@gmail.com?subject=Gop%20y%20va%20trai%20nghiem%20N-Software" class="btn-primary">
+            <span>Gửi email: anhngocinc@gmail.com</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- FOOTER ĐỒNG BỘ -->
+      <footer class="site-footer">
+        <div>
+          &copy; 2026 | <strong>ANHNGOCINC</strong> — PERSONAL ARCHIVE &amp; N-SOFTWARE
+        </div>
+        <div>
+          Liên hệ: <a href="mailto:anhngocinc@gmail.com" style="color: var(--accent-gold); font-weight: 600;">anhngocinc@gmail.com</a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="js/main.js?v=20261212b"></script>
+</body>
+
+</html>

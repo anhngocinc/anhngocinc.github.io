@@ -1,4 +1,4 @@
-# ANHNGOCINC.COM — Portfolio & Software Suite (Bento Grid / Windows Metro Dark Mode)
+# ANHNGOCINC.COM — Company Profile, Portfolio & Software Suite
 
 Trang web thương hiệu sáng tạo & hệ sinh thái phần mềm phát triển bởi **AnhNgocInc**: Đạo diễn hình ảnh, Chuyên gia kỹ xảo & Dựng phim với **20+ năm kinh nghiệm**, kết hợp phát triển công cụ tự động hóa quy trình sản xuất phim trường (**QuickProj**) và ứng dụng âm thanh chuyên nghiệp (**Wave N Player**).
 
@@ -9,7 +9,7 @@ Trang web thương hiệu sáng tạo & hệ sinh thái phần mềm phát tri�
 ```text
 C:\ANHNGOCINC.COM\
 │
-├── index.html                   # Trang chủ Bento Grid (Single-Page tích hợp 8 khối đa chức năng)
+├── index.html                   # Trang chủ Company Profile (Single-Page tích hợp các khối đa chức năng)
 ├── gallery.html                 # Trang Danh mục Dự án (Tile Grid 3x3 với 9 hồ sơ dự án & phần mềm chuẩn xác)
 ├── videos.html                  # Trang Video Showcase (Spotlight 4K Stream + 6 Video YouTube chính thức)
 ├── audio.html                   # Trang Audio Records (Top tác phẩm SoundCloud HanoiRec & Banner Wave N Player)
@@ -17,7 +17,7 @@ C:\ANHNGOCINC.COM\
 ├── logo.png                     # Logo thương hiệu chính thức (54x54 với hiệu ứng 3D xoay & Neon Glow)
 │
 ├── css\
-│   ├── style.css                # Giao diện Bento Grid, Metro Tiles, Software Suite Cards, 4K Video Player
+│   ├── style.css                # Giao diện Company Profile Editorial (Charcoal, Champagne Gold & Paper Contrast)
 │   └── content-view.css         # Phong cách dành riêng cho các trang nội dung chi tiết
 │
 ├── js\
@@ -116,8 +116,8 @@ Trang `videos.html` đã được tối ưu hóa với responsive iframe (tỷ l
   - Điều hướng thư mục Natural Sort (MPC-HC style) và trích xuất clip lossless (`-c copy`) không cần re-encode.
   - Có trang chi tiết riêng tại: [`content/projects/airblade-n-player.html`](file:///c:/ANHNGOCINC.COM/content/projects/airblade-n-player.html).
 
-### 4. Đồng bộ hóa Menu Điều hướng, Bento Grid 3x3 & Link toàn hệ thống
+### 4. Đồng bộ hóa Menu Điều hướng, Portfolio 3x3 & Link toàn hệ thống
 * **Lưới 3x3 tại `gallery.html`:** Kết nối 9 ô chuẩn xác tới 6 dự án thực tế và bộ 3 phần mềm độc quyền (Tile 7: QuickProj, Tile 8: Wave N Player, Tile 9: AirBlade N Player).
 * **Block 8 trang chủ `index.html`:** Trưng bày cả 3 phần mềm độc quyền với layout 3 cột responsive hiện đại.
 * **Block 6 trang chủ `index.html`:** Hiển thị 4 dự án thực tế tiêu biểu (DoP, LifeTV, HanoiRec, NDT Post) với ảnh chất lượng cao.
-* **Hotline thống nhất:** `(+84) 0708090007` trên toàn bộ các trang web.
+* **Liên hệ thống nhất:** Kết nối trực tiếp qua LinkedIn `@anhngocinc` và các kênh chính thức trên toàn bộ website.

@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Dự Án & Tác Phẩm Tiêu Biểu | AnhNgocInc">
   <meta property="og:description"
-    content="Khám phá các dự án được triển khai về sản xuất hình ảnh, ứng dụng phần mềm, chuyển giao công nghệ được phát triển bởi AnhNgocInc.">
+    content="Khám phá các dự án phim trường, hậu kỳ kỹ xảo và phần mềm công nghệ phát triển bởi AnhNgocInc.">
   <meta property="og:image" content="assets/banner.jpg">
 
   <!-- Google Fonts: Inter & Montserrat -->
@@ -25,8 +25,8 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/content-view.css">
+  <link rel="stylesheet" href="css/style.css?v=20261212b">
+  <link rel="stylesheet" href="css/content-view.css?v=20261212b">
 </head>
 
 <body>
@@ -50,15 +50,9 @@
         <ul class="site-nav-menu">
           <li><a href="index.html" class="nav-link-pill">Trang chủ</a></li>
           <li><a href="gallery.html" class="nav-link-pill is-active">Dự án</a></li>
+          <li><a href="n-software.html" class="nav-link-pill">N-Software</a></li>
           <li><a href="videos.html" class="nav-link-pill">Video (YouTube)</a></li>
           <li><a href="audio.html" class="nav-link-pill">Audio (Hanoirec)</a></li>
-          <li>
-            <a href="" class="nav-link-pill hotline-btn" title="AnhNgocInc Dev">
-            
-              <span>N-Software</span>
-            </a>
-          
-          </li>
         </ul>
       </header>
 
@@ -77,6 +71,10 @@
             </p>
           </div>
           <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <a href="n-software.html" class="nav-link-pill"
+              style="color: var(--accent-gold); border-color: rgba(212, 180, 131, 0.4);">
+              <span>N-Software (6 Ứng Dụng) &rarr;</span>
+            </a>
             <a href="index.html" class="nav-back-link">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <line x1="19" y1="12" x2="5" y2="12"></line>
@@ -92,7 +90,8 @@
       <div class="gallery-grid-3x3 anim-fade-up">
 
         <!-- Tile 1: DOP -->
-        <a href="content/projects/dop.html" class="gallery-card-3x3" title="01. Đạo diễn hình ảnh (DoP) & Chỉ đạo on-set">
+        <a href="content/projects/dop.html" class="gallery-card-3x3"
+          title="01. Đạo diễn hình ảnh (DoP) & Chỉ đạo on-set">
           <img src="assets/projects/dop/DOP (2).jpg" alt="DOP On-Set Directing" loading="lazy">
           <div class="gallery-card-overlay">
             <span class="gallery-card-tag">Hiện trường sản xuất</span>
@@ -110,7 +109,8 @@
         </a>
 
         <!-- Tile 3: LIFETV -->
-        <a href="content/projects/lifetv.html" class="gallery-card-3x3" title="03. Chuyển giao công nghệ Livestream LifeTV">
+        <a href="content/projects/lifetv.html" class="gallery-card-3x3"
+          title="03. Chuyển giao công nghệ Livestream LifeTV">
           <img src="assets/projects/lifetv/LifeTV (1).jpg" alt="LifeTV livestream" loading="lazy">
           <div class="gallery-card-overlay">
             <span class="gallery-card-tag">LifeTV Livestream</span>
@@ -132,12 +132,14 @@
           <img src="assets/projects/skn/SKN (3).jpg" alt="Sân khấu nhỏ Hà Nội" loading="lazy">
           <div class="gallery-card-overlay">
             <span class="gallery-card-tag">Sân khấu nhỏ Hà Nội</span>
-            <h3 class="gallery-card-title">Tham gia cùng ĐD Phan Khởi Nhật, BS. Nguyễn Văn Dũng & NSND Phạm Thanh Hương</h3>
+            <h3 class="gallery-card-title">Tham gia cùng ĐD Phan Khởi Nhật, BS. Nguyễn Văn Dũng & NSND Phạm Thanh Hương
+            </h3>
           </div>
         </a>
 
         <!-- Tile 6: NDT POST-PRODUCTION -->
-        <a href="content/projects/ndtpost.html" class="gallery-card-3x3" title="06. Trung tâm hậu kỳ NDT Post-Production">
+        <a href="content/projects/ndtpost.html" class="gallery-card-3x3"
+          title="06. Trung tâm hậu kỳ NDT Post-Production">
           <img src="assets/projects/ndtpost/NDTPOSTPRODUCTION (1).jpg" alt="NDT Post-Production" loading="lazy">
           <div class="gallery-card-overlay">
             <span class="gallery-card-tag">NDT Post-Production</span>
@@ -148,9 +150,9 @@
         <!-- Tile 7: QuickProj (Phần mềm độc quyền) -->
         <a href="content/projects/quickproj.html" class="gallery-card-3x3" title="07. QuickProj of AnhNgocInc.com">
           <img src="assets/quickproj-icon.png" alt="QuickProj of AnhNgocInc" loading="lazy"
-            style="object-fit: contain; background: #0f172a; padding: 24px;">
+            style="object-fit: contain; background: #141517; padding: 24px;">
           <div class="gallery-card-overlay">
-            <span class="gallery-card-tag" style="background: rgba(249, 115, 22, 0.9);">Phần Mềm • Rust 2026</span>
+            <span class="gallery-card-tag">Phần Mềm • Rust 2026</span>
             <h3 class="gallery-card-title">QuickProj: Tự động hóa Adobe Premiere Pro siêu tốc</h3>
           </div>
         </a>
@@ -159,7 +161,7 @@
         <a href="content/projects/wave-n-player.html" class="gallery-card-3x3" title="08. Wave N Player 1.2.2">
           <img src="assets/wavenplayer-splash.png" alt="Wave N Player" loading="lazy">
           <div class="gallery-card-overlay">
-            <span class="gallery-card-tag" style="background: rgba(16, 185, 129, 0.9);">Audio Software • Resonic UX</span>
+            <span class="gallery-card-tag">Audio Software • Resonic UX</span>
             <h3 class="gallery-card-title">Wave N Player 1.2.2: Trình phát sample âm thanh tức thì</h3>
           </div>
         </a>
@@ -168,7 +170,7 @@
         <a href="content/projects/airblade-n-player.html" class="gallery-card-3x3" title="09. AirBlade N Player 0.1.2">
           <img src="assets/airblade-splash.png" alt="AirBlade N Player" loading="lazy">
           <div class="gallery-card-overlay">
-            <span class="gallery-card-tag" style="background: rgba(2, 132, 199, 0.9);">Video Player • PySide6 / mpv</span>
+            <span class="gallery-card-tag">Video Player • PySide6 / mpv</span>
             <h3 class="gallery-card-title">AirBlade N Player 0.1.2: Trình phát video chuyên nghiệp & lossless clip</h3>
           </div>
         </a>
@@ -178,17 +180,18 @@
       <!-- FOOTER ĐỒNG BỘ CHUẨN TRANG CHỦ -->
       <footer class="site-footer">
         <div>
-          &copy; 2026 <strong>AnhNgocInc</strong>. All rights reserved. Bento Grid / Metro Dark Mode.
+          &copy; 2026 | <strong>ANHNGOCINC</strong> — PERSONAL ARCHIVE &amp; N-SOFTWARE
         </div>
-<div>
-          AnhNgocInc Projects
+        <div>
+          Liên hệ: <a href="mailto:anhngocinc@gmail.com"
+            style="color: var(--accent-gold); font-weight: 600;">anhngocinc@gmail.com</a>
         </div>
       </footer>
 
     </main>
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261212b"></script>
 </body>
 
 </html>

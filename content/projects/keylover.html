@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NDT Keylover — Widget Bàn Phím Trong Suốt Cho Giảng Dạy | N-Software — AnhNgocInc</title>
+  <meta name="description" content="NDT Keylover phát triển bởi AnhNgocInc phục vụ giảng dạy dựng phim tại NDT Post-Production: Widget bàn phím trong suốt bằng Rust + tiny-skia, RAM 10–25MB, 3 chế độ Passive/Active/Edit.">
+  <link rel="icon" type="image/png" href="../../assets/logo.png">
+  <meta property="og:title" content="NDT Keylover — Transparent Keyboard Overlay | N-Software">
+  <meta property="og:image" content="../../assets/keylover-about.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=20261212b">
+  <link rel="stylesheet" href="../../css/content-view.css?v=20261212b">
+</head>
+<body>
+  <div class="app-viewport">
+    <main class="bento-wrapper">
+      <header class="site-header anim-fade-up">
+        <a href="../../index.html" class="brand-badge" style="text-decoration: none;">
+          <div class="brand-logo-wrapper">
+            <img src="../../assets/logo.png" alt="AnhNgocInc Logo" class="brand-logo-img">
+          </div>
+          <div>
+            <h2 class="brand-title">AnhNgoc<span>Inc</span></h2>
+            <span class="brand-tagline">Founder, Research and Development</span>
+          </div>
+        </a>
+        <ul class="site-nav-menu">
+          <li><a href="../../index.html" class="nav-link-pill">Trang chủ</a></li>
+          <li><a href="../../gallery.html" class="nav-link-pill">Dự án</a></li>
+          <li><a href="../../n-software.html" class="nav-link-pill is-active">N-Software</a></li>
+          <li><a href="../../videos.html" class="nav-link-pill">Video (YouTube)</a></li>
+          <li><a href="../../audio.html" class="nav-link-pill">Audio (Hanoirec)</a></li>
+        </ul>
+      </header>
+
+      <div class="header-nav-group anim-fade-up" style="margin-bottom: 20px;">
+        <a href="../../n-software.html" class="nav-back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>N-Software</span>
+        </a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">NDT Keylover</span>
+      </div>
+
+      <div class="subpage-bento-grid">
+        <article class="bento-card subpage-main-card anim-fade-up">
+          <header class="article-header">
+            <span class="article-badge">N-Software • Rust &amp; Native Window</span>
+            <h1 class="article-title">NDT Keylover — Keyboard Overlay Widget</h1>
+            <div class="article-meta">
+              <span>Phiên bản: v0.1.0</span>
+              <span>•</span>
+              <span>Công nghệ: Rust / tiny-skia / egui</span>
+              <span>•</span>
+              <span>RAM thường trú: ~10–25 MB</span>
+            </div>
+          </header>
+
+          <div class="article-hero-media">
+            <img src="../../assets/keylover-about.jpg" alt="NDT Keylover Interface">
+            <div class="media-caption">NDT Keylover — Ứng dụng phát triển từ nhu cầu giảng dạy phím tắt dựng phim thực tế tại NDT Post-Production.</div>
+          </div>
+
+          <div class="article-body">
+            <h2>Vì sao công cụ này ra đời?</h2>
+            <p>
+              Trong các buổi hướng dẫn dựng phim Premiere Pro, DaVinci Resolve hay After Effects, học viên rất khó theo kịp tốc độ bấm phím tắt của giảng viên nếu chỉ nghe nói miệng. <strong>NDT Keylover</strong> ra đời để hiển thị trực quan từng phím đang nhấn bằng một bàn phím ảo trong suốt gọn nhẹ, có thể tách rời từng cụm phím đặt vào những góc trống trên màn hình mà không che mất timeline.
+            </p>
+
+            <div class="highlight-box">
+              <h3>Kiến trúc tinh gọn: Không Electron, không WebView, không ghi log</h3>
+              <p>
+                Phần overlay chạy bằng Rust thuần + cửa sổ native (Win32 / AppKit) kết hợp thư viện vẽ <code>tiny-skia</code>, tiêu thụ chỉ khoảng 10–25 MB RAM và gần 0% CPU khi rảnh. Hộp thoại Cài đặt (<code>egui</code>) chạy ở tiến trình riêng theo yêu cầu — đóng là giải phóng toàn bộ bộ nhớ. Tuyệt đối không ghi log hay gửi nội dung phím ra mạng.
+              </p>
+            </div>
+
+            <h2>Ba chế độ vận hành linh hoạt</h2>
+            <div class="workflow-steps">
+              <div class="step-card">
+                <div class="step-num">01</div>
+                <div class="step-content">
+                  <h4>Passive Mode (Mặc định an toàn)</h4>
+                  <p>Luôn nổi trên cùng, đồng bộ sáng phím theo bàn phím thật, xuyên hoàn toàn thao tác chuột/chạm và không bao giờ cướp focus khỏi phần mềm dựng phim.</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <div class="step-num">02</div>
+                <div class="step-content">
+                  <h4>Active Mode (Chạm / Click để gõ)</h4>
+                  <p>Cho phép chạm đa điểm trên màn hình cảm ứng Windows hoặc click chuột trực tiếp vào từng phím trên overlay để nhập liệu mà vẫn không làm mất focus cửa sổ mục tiêu.</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <div class="step-num">03</div>
+                <div class="step-content">
+                  <h4>Edit Mode (Tùy biến cụm phím tự do)</h4>
+                  <p>Tách bàn phím thành nhiều cụm phím độc lập (cluster), kéo đặt từng cụm vào vị trí mong muốn, tùy chỉnh màu sắc, độ trong suốt và lưu profile cấu hình riêng.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="article-footer">
+            <div class="share-group">
+              <span class="share-tag">#NDTKeylover #NSoftware #Rust #TeachingTool</span>
+            </div>
+            <a href="../../n-software.html" class="bottom-close-btn">
+              <span>Quay lại N-Software</span>
+            </a>
+          </footer>
+        </article>
+
+        <aside class="subpage-sidebar anim-fade-up">
+          <div class="bento-card sidebar-bento-card">
+            <div class="sidebar-profile-box">
+              <img src="../../assets/keylover-icon.png" alt="NDT Keylover Icon" class="sidebar-avatar" style="object-fit: contain; padding: 4px; background: #121315;">
+              <div>
+                <h3 class="sidebar-name">NDT Keylover</h3>
+                <span class="sidebar-role">Keyboard Overlay Widget</span>
+              </div>
+            </div>
+            <p class="sidebar-bio">
+              Công cụ hiển thị phím tắt trực quan dành cho giảng viên, người hướng dẫn kỹ thuật và nhà sáng tạo nội dung.
+            </p>
+            <a href="mailto:anhngocinc@gmail.com?subject=Trai%20nghiem%20NDT%20Keylover" class="btn-primary" style="width: 100%; justify-content: center;">
+              Liên hệ trải nghiệm
+            </a>
+          </div>
+
+          <div class="bento-card sidebar-bento-card">
+            <div class="card-meta-tag">CÁC ỨNG DỤNG N-SOFTWARE KHÁC</div>
+            <div class="related-list">
+              <a href="visionscope.html" class="related-item-link">
+                <div class="related-meta">
+                  <div class="related-title">VisioNscope</div>
+                  <span class="related-tag">C++20 • GPU Video Scope</span>
+                </div>
+              </a>
+              <a href="ncubix.html" class="related-item-link">
+                <div class="related-meta">
+                  <div class="related-title">nCubix</div>
+                  <span class="related-tag">TypeScript • 3D Rubik</span>
+                </div>
+              </a>
+              <a href="airblade-n-player.html" class="related-item-link">
+                <div class="related-meta">
+                  <div class="related-title">AirBlade N Player</div>
+                  <span class="related-tag">PySide6 • libmpv Player</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="site-footer">
+        <div>&copy; 2026 | <strong>ANHNGOCINC</strong> — PERSONAL ARCHIVE &amp; N-SOFTWARE</div>
+        <div>Liên hệ: <a href="mailto:anhngocinc@gmail.com" style="color: var(--accent-gold); font-weight: 600;">anhngocinc@gmail.com</a></div>
+      </footer>
+    </main>
+  </div>
+  <script src="../../js/main.js?v=20261212b"></script>
+</body>
+</html>
