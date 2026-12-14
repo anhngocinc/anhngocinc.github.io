@@ -199,6 +199,49 @@ body {
   transform: translateY(-1px);
 }
 
+/* Language Switcher (VI / EN) */
+.lang-switch-item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: var(--border-radius-sm);
+  background: rgba(212, 180, 131, 0.06);
+  border: 1px solid rgba(212, 180, 131, 0.35);
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.lang-switch-btn:hover {
+  border-color: var(--accent-gold);
+  background: rgba(212, 180, 131, 0.14);
+}
+
+.lang-switch-btn .lang-opt {
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.lang-switch-btn .lang-opt.is-current {
+  color: var(--accent-gold);
+}
+
+.lang-switch-btn .lang-sep {
+  color: rgba(255, 255, 255, 0.22);
+  font-weight: 400;
+}
+
 .hotline-btn {
   color: var(--accent-gold) !important;
   background: rgba(212, 180, 131, 0.08) !important;
